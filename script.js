@@ -54,8 +54,10 @@ if (dropdownButton && dropdownMenu && dropdown && navLinks) {
   // Close when another navigation option is hovered.
   navLinks.addEventListener("pointerover", (event) => {
     if (event.pointerType === "touch") return;
-    if (!event.target.closest(".nav-dropdown") &&
-        event.target.closest("a, button")) {
+    if (
+      !event.target.closest(".nav-dropdown") &&
+      event.target.closest("a, button")
+    ) {
       closeProjectsDropdown();
     }
   });
@@ -79,8 +81,16 @@ if (dropdownButton && dropdownMenu && dropdown && navLinks) {
 
     const buttonRect = dropdownButton.getBoundingClientRect();
     const menuRect = dropdownMenu.getBoundingClientRect();
-    const buttonDistance = distanceFromRect(event.clientX, event.clientY, buttonRect);
-    const menuDistance = distanceFromRect(event.clientX, event.clientY, menuRect);
+    const buttonDistance = distanceFromRect(
+      event.clientX,
+      event.clientY,
+      buttonRect,
+    );
+    const menuDistance = distanceFromRect(
+      event.clientX,
+      event.clientY,
+      menuRect,
+    );
 
     if (Math.min(buttonDistance, menuDistance) > closeDistance) {
       closeProjectsDropdown();
@@ -95,25 +105,25 @@ if (dropdownButton && dropdownMenu && dropdown && navLinks) {
   });
 }
 
-// Hover video previews
+const hasHover = window.matchMedia("(hover: hover) and (pointer: fine)");
+
 document.querySelectorAll(".project-card").forEach((card) => {
   const video = card.querySelector(".preview-hover");
+
   if (!video) return;
 
-  card.addEventListener("pointerenter", (event) => {
-    if (event.pointerType === "touch") return;
-    video.currentTime = 0;
-    const playback = video.play();
-    if (playback && typeof playback.catch === "function") {
-      playback.catch(() => {});
-    }
-  });
+  // Desktop: play video when hovering.
+  if (hasHover.matches) {
+    card.addEventListener("mouseenter", () => {
+      video.currentTime = 0;
+      video.play().catch(() => {});
+    });
 
-  card.addEventListener("pointerleave", (event) => {
-    if (event.pointerType === "touch") return;
-    video.pause();
-    video.currentTime = 0;
-  });
+    card.addEventListener("mouseleave", () => {
+      video.pause();
+      video.currentTime = 0;
+    });
+  }
 });
 
 // Expand/collapse project cards
@@ -137,6 +147,22 @@ projectCards.forEach((card) => {
     }));
 
     const isExpanded = card.classList.toggle("is-expanded");
+    
+    // Mobile: play the video when the card expands.
+    const video = card.querySelector(".preview-hover");
+
+    if (video && !hasHover.matches) {
+      if (isExpanded) {
+        video.currentTime = 0;
+        video.play().catch((error) => {
+          console.log("Mobile video playback failed:", error);
+        });
+      } else {
+        video.pause();
+        video.currentTime = 0;
+      }
+    }
+
     card.setAttribute("aria-expanded", String(isExpanded));
     details.setAttribute("aria-hidden", String(!isExpanded));
 
@@ -165,7 +191,10 @@ projectCards.forEach((card) => {
         item.card.style.width = `${oldRect.width}px`;
         const animation = item.card.animate(
           [
-            { width: `${oldRect.width}px`, transform: `translate(${dx}px, ${dy}px)` },
+            {
+              width: `${oldRect.width}px`,
+              transform: `translate(${dx}px, ${dy}px)`,
+            },
             { width: `${newRect.width}px`, transform: "translate(0, 0)" },
           ],
           { duration: 400, easing: "cubic-bezier(0.22, 1, 0.36, 1)" },

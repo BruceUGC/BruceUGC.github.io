@@ -753,3 +753,22 @@ h2 {
     transition: none !important;
   }
 }
+
+/* Mobile and touch devices */
+@media (hover: none) {
+  .project-card .preview-hover {
+    opacity: 0;
+  }
+
+  .project-card .preview-static {
+    opacity: 1;
+  }
+
+  .project-card.is-expanded .preview-hover {
+    opacity: 1;
+  }
+
+  .project-card.is-expanded .preview-static {
+    opacity: 0;
+  }
+}
