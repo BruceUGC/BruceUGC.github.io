@@ -1,147 +1,409 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio of Bruce van den Berg — c++ games programmer.">
-  <meta name="theme-color" content="#10131a">
-  <title>Bruce van den Berg — Games Programmer</title>
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css">
-  <script src="script.js" defer></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <nav class="nav wrap" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Bruce van den Berg home"><span class="brand-mark">&lt;/&gt;</span> Bruce van den Berg — Games Programmer</a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
-      <div class="nav-links" id="nav-links">
-        <div class="nav-dropdown">
-        <button class="dropdown-toggle" type="button" aria-expanded="false" aria-controls="projects-menu"> Projects<span aria-hidden="true">⌄</span></button>
-        <div class="dropdown-menu" id="projects-menu" hidden>
-        <a href="#ReleasedTitles">Released Titles</a>
-        <a href="#HobbyProjects">Hobby projects</a>
-        </div></div>
-        <a href="#about">About</a><a href="#contact">Contact</a>
-        <button class="theme-toggle" type="button" aria-label="Switch color theme">☼</button>
-      </div>
-    </nav>
-  </header>
+  <head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1" name="viewport">
+    <meta content="Portfolio of Bruce van den Berg — c++ games programmer." name="description">
+    <meta content="#10131a" name="theme-color">
+    <title>Bruce van den Berg — Games Programmer</title>
+    <link href="assets/favicon.svg" rel="icon" type="image/svg+xml">
+    <link href="styles.css" rel="stylesheet">
+    <script defer="" src="script.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav aria-label="Main navigation" class="nav wrap">
+        <a aria-label="Bruce van den Berg home" class="brand" href="#top">
+          <span class="brand-mark">&lt;/&gt;</span> 
+          Bruce van den Berg — Games Programmer
+        </a>
+        <button
+          aria-controls="nav-links"
+          aria-expanded="false"
+          class="menu-toggle"
+          type="button"
+        >
+          Menu
+        </button>
+        <div class="nav-links" id="nav-links">
+          <div class="nav-dropdown">
+            <button
+              aria-controls="projects-menu"
+              aria-expanded="false"
+              class="dropdown-toggle"
+              type="button"
+            >
+              Projects<span aria-hidden="true">⌄</span>
+            </button>
+            <div class="dropdown-menu" hidden="" id="projects-menu">
+              <a href="#ReleasedTitles">Released Titles</a>
+              <a href="#HobbyProjects">Hobby projects</a>
+            </div>
+          </div>
+          <a href="#about">About</a><a href="#contact">Contact</a>
+          <button
+            aria-label="Switch color theme"
+            class="theme-toggle"
+            type="button"
+          >
+            ☼
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" id="top">
+        <p class="eyebrow">
+          <span class="status-dot"></span> 
+          Available for new opportunities in the games industry
+        </p>
+        <h1>
+          I create <span class="gradient-text">games</span><br>
+          with passion, experience and knowledge.
+        </h1>
+        <p class="hero-copy">
+          I am <strong>Bruce van den Berg</strong>, A C++ programmer with strong game development knowledge and expertise in ECS and AI. 
+          With game engine knowledge in UE5 and proprietary engine(s)
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#ReleasedTitles">
+            Explore my work 
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <span>Based in United Kingdom</span>
+          <span>·</span>
+          <span>Open to in-location &amp; remote work</span>
+        </div>
+        <div aria-hidden="true" class="hero-orbit">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="orbit-core">&lt; / &gt;</div>
+        </div>
+      </section>
+      <section class="section wrap" id="ReleasedTitles">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">CONTRIBUTED WORK</p>
+            <h2>Released titles</h2>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-art">
+              <img
+                alt="Promotional image of game I worked on"
+                class="project-screenshot"
+                src="./Images/DaysGoneRemastered.png"
+                >
+              <span class="art-caption">Days Gone Remastered</span>
+            </div>
+            <div class="project-body">
+              <div class="project-title"><h3>Days Gone Remastered</h3></div>
+              <div class="skills">
+                <h3>Platforms</h3>
+                <div class="skill-list"><span>PS5</span><span>PC</span></div>
+              </div>
+              <h4>My major contributions</h4>
+              <ul class="project-details">
+                <li>Optimizing freaker horde ECS</li>
+                <li>Bug fixing and optimization</li>
+                <li>Supported UI team</li>
+              </ul>
+              <h4>Game overview</h4>
+              <p>
+                Days Gone Remastered is an open-world action-adventure set in a post-apocalyptic world overrun by Freakers. 
+                Players take on the role of Deacon St. John, a drifter fighting to survive in a dangerous world filled with hostile enemies, challenging encounters, and unpredictable threats.
+              </p>
+              <div class="project-expanded">
+                <div class="project-expanded-inner">
+                  <ul class="project-details"></ul>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art">
+              <img
+                alt="Promotional image of game I worked on"
+                class="project-screenshot"
+                src="./Images/MindsEye.png"
+              >
+              <span class="art-caption">MindsEye</span>
+            </div>
+            <div class="project-body">
+              <div class="project-title"><h3>Mindseye</h3></div>
+              <div class="skills">
+                <h3>Platforms</h3>
+                <div class="skill-list">
+                  <span>PS5</span><span>PC</span><span>Xbox</span>
+                </div>
+              </div>
+              <h4>My major contributions</h4>
+              <ul class="project-details">
+                <li>City scale navigation</li>
+                <li>NPC AI</li>
+                <li>Area demographic NPC distribution</li>
+              </ul>
+              <h4>Game overview</h4>
+              <p>
+                MindsEye is a cinematic, single-player sci-fi action-adventure set in the near-future city of Redrock. Players take on the role  of Jacob Diaz,
+                 uncovering a conspiracy involving advanced technology, artificial intelligence, and corporate power through intense combat, high-speed driving, and story-driven gameplay.
+              </p>
+              <div class="project-expanded">
+                <div class="project-expanded-inner">
+                  <ul class="project-details"></ul>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-art">
+              <img
+                alt="Promotional image of game I worked on"
+                class="project-screenshot"
+                src="./Images/Returnal.png"
+              >
+              <span class="art-caption">Returnal</span>
+            </div>
+            <div class="project-body">
+              <div class="project-title">
+                <h3>Returnal &amp; Returnal PC</h3>
+              </div>
+              <div class="skills">
+                <h3>Platforms</h3>
+                <div class="skill-list"><span>PS5</span><span>PC</span></div>
+              </div>
+              <h4>My major contributions</h4>
+              <ul class="project-details">
+                <li>Supported AI team</li>
+                <li>Accessibility features</li>
+                <li>Game option settings implementations</li>
+              </ul>
+              <h4>Game overview</h4>
+              <p>
+                Returnal is a third-person sci-fi action roguelike developed by Housemarque. Players take on the role of Selene, stranded on the mysterious alien planet of Atropos,
+                 where they must fight through hostile environments, adapt to ever-changing challenges, and uncover the secrets behind a mysterious time loop.
+              </p>
+              <div class="project-expanded">
+                <div class="project-expanded-inner">
+                  <ul class="project-details"></ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section wrap" id="HobbyProjects">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">PERSONAL PROJECT(S)</p>
+            <h2>Self developement projects</h2>
+          </div>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <div class="project-art">
+              <img
+                alt="Icon of my personal development game engine I worked on"
+                class="project-screenshot-scale"
+                src="./Images/PersonalDevelopment.png"
+              >
+              <span class="art-caption">Unnamed Engine</span>
+            </div>
+            <div class="project-body">
+              <div class="project-title">
+                <h3>Unnamed Engine</h3>
+              </div>
+              <p>
+                A personal development project Within I develop a game framework to learn and expand on my knowledge in general game development topics and my preferred fields
+              </p>
+              <div class="skills">
+                <div class="skill-list">
+                  <span>C++</span>
+                  <span>OpenGL</span>
+                  <span>Custom Framework</span>
+                </div>
+              </div>
+              <div class="project-expanded">
+                <div class="project-expanded-inner">
+                  <ul class="project-details"></ul>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-preview">
+              <!-- Static image -->
+              <img
+                alt="Screenshot of my game"
+                class="preview-static"
+                src="./Images/NavGenPreview.png"
+              >
+              <!-- Animated video -->
+              <video
+                class="preview-hover"
+                loop=""
+                muted=""
+                playsinline=""
+                preload="none"
+              >
+                <source
+                  src="./assets/Videos/NavgenSpedup.mp4"
+                  type="video/mp4"
+                >
+              </video>
+            </div>
+            <div class="project-body">
+              <div class="project-title"><h3>Navmesh &amp; Pathing</h3></div>
+              <p>
+                A 3D navmesh generation and pathfinding implemented within my Unnamed Engine project. Sesearched and written by myself to learn the extensive possibilities with path generation.
+              </p>
+              <div class="skills">
+                <div class="skill-list">
+                  <span>C++</span>
+                  <span>OpenGL</span>
+                  <span>Unnamed Engine</span>
+                </div>
+              </div>
 
-  <main id="main">
-    <section class="hero wrap" id="top">
-      <p class="eyebrow"><span class="status-dot"></span> Available for new opportunities in the games industry</p>
-      <h1>I create <span class="gradient-text">games</span><br> with passion, experience and knowledge.</h1>
-      <p class="hero-copy">I am <strong>Bruce van den Berg</strong>, A C++ programmer with strong game development knowledge and expertise in ECS and AI. With game engine knowledge in UE5 and proprietary engine(s)</p>
-      <div class="hero-actions">
-        <a class="button primary" href="#ReleasedTitles">Explore my work <span aria-hidden="true">↗</span></a>
-        <a class="button secondary" href="#contact">Get in touch</a>
-      </div>
-      <div class="hero-meta"><span>Based in United Kingdom</span><span>·</span><span>Open to remote work & in-location</span></div>
-      <div class="hero-orbit" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit-core">&lt; / &gt;</div></div>
-    </section>
-
-    <section class="section wrap" id="ReleasedTitles">
-      <div class="section-heading"><div><p class="eyebrow">CONTRIBUTED WORK</p><h2>Released titles</h2></div></div>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-art">
-          <img class="project-screenshot" src="./Images/DaysGoneRemastered.png" alt="Promotional image of game I worked on">
-          <span class="art-caption">Days Gone Remastered</span>
+              <div class="project-expanded">
+                <div class="project-expanded-inner">
+                  <ul class="project-details"></ul>
+                </div>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-preview">
+              <!-- Static image -->
+              <img
+                alt="Screenshot of my game"
+                class="preview-static"
+                src="./Images/10milliondots.png"
+              >
+              <!-- Animated video -->
+              <video
+                class="preview-hover"
+                loop=""
+                muted=""
+                playsinline=""
+                preload="none"
+              >
+                <source
+                  src="./assets/Videos/10milliondots.mp4"
+                  type="video/mp4"
+                >
+              </video>
+            </div>
+            <div class="project-body">
+              <div class="project-title">
+                <h3>Entity Component System</h3>
+              </div>
+              <p>
+                Custom made Entity component system to create a high efficient processing system for a game engine. The core of of my Unnamed Engine project.
+              </p>
+              <div class="skills">
+                <div class="skill-list">
+                  <span>C++</span>
+                  <span>OpenGL</span>
+                  <span>Unnamed Engine</span>
+                </div>
+              </div>
+              <div class="project-expanded">
+                <div class="project-expanded-inner">
+                  <ul class="project-details"></ul>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section about-section" id="about">
+        <div class="wrap about-layout">
+          <div>
+            <p class="eyebrow">SOME INFORMATION ABOUT ME</p>
+            <h2>
+              Gamer by nature.<br><span class="muted"
+                >Programmer by practice.</span
+              >
+            </h2>
           </div>
-          <div class="project-body"><div class="project-title"><h3>Days Gone Remastered</h3></div>
-          <div class="skills"><h3>Platforms</h3><div class="skill-list"><span>PS5</span><span>PC</span></div>
-          <h4>Game overview</h4>
-          <p>Days Gone Remastered is an open-world action-adventure set in a post-apocalyptic world overrun by Freakers. Players take on the role of Deacon St. John, a drifter fighting to survive in a dangerous world filled with hostile enemies, challenging encounters, and unpredictable threats.</p>
-          <h4>My major contributions</h4>
-          <ul class="project-details">
-            <li>Optimizing freaker horde ECS</li>
-            <li>Bug fixing and optimization</li>
-            <li>Supported UI team</li>
-          </ul>
-        </article>
-        <article class="project-card">
-          <div class="project-art">
-          <img class="project-screenshot" src="./Images/MindsEye.png" alt="Promotional image of game I worked on">
-          <span class="art-caption">MindsEye</span>
+          <div class="about-copy">
+            <p>
+              I am a programmer who has a passion for making games. I care about understanding the systems I use and make the complex systems myself to make games feel more alive.
+               My passion for making games comes from my livelong history of enjoying playing games and interest in programming since I was young.
+            </p>
+            <p>
+              When I am not coding, I will be playing games and learn what makes each unique game fun to play to help inspire me with new ideas.
+            </p>
+            <div class="skills">
+              <h3>Tools I work with</h3>
+              <div class="skill-list">
+                <span>Visual studio</span>
+                <span>UE5</span>
+                <span>Perforce/P4V</span>
+                <span>Github</span>
+                <span>UnrealGameSync</span>
+              </div>
+              <div class="skills">
+                <h3>Technical specialisms</h3>
+                <div class="skill-list">
+                  <span>Entity Component System</span>
+                  <span>Unreal Mass</span>
+                  <span>Navmesh Generation</span>
+                  <span>Pathfinding</span>
+                  <span>AI systems</span>
+                </div>
+              </div>
+            </div>
           </div>
-          <div class="project-body"><div class="project-title"><h3>Mindseye</h3></div>
-          <div class="skills"><h3>Platforms</h3><div class="skill-list"><span>PS5</span><span>PC</span><span>Xbox</span></div>
-          <h4>Game overview</h4>
-          <p>MindsEye is a cinematic, single-player sci-fi action-adventure set in the near-future city of Redrock. Players take on the role of Jacob Diaz, uncovering a conspiracy involving advanced technology, artificial intelligence, and corporate power through intense combat, high-speed driving, and story-driven gameplay.</p>
-          <h4>My major contributions</h4>
-          <ul class="project-details">
-            <li>City scale navigation</li>
-            <li>NPC AI</li>
-            <li>Area demographic NPC distribution</li>
-          </ul>
-        </article>
-        <article class="project-card">
-          <div class="project-art">
-          <img class="project-screenshot" src="./Images/Returnal.png" alt="Promotional image of game I worked on">
-          <span class="art-caption">Returnal</span>
+        </div>
+      </section>
+      <section class="section wrap" id="contact">
+        <div class="contact-card">
+          <p class="eyebrow">LIKE WHAT YOU SEE?</p>
+          <h2>
+            Let me work with you,<br>
+            <span class="gradient-text">
+              to make amazing games.
+            </span>
+          </h2>
+          <p>
+            Do you have an opportunity or any question? Feel free to reach out to me.
+          </p>
+          <a class="button primary" href="mailto:bruceugc@gmail.com">
+            Email me @ bruceugc@gmail.com 
+            <span aria-hidden="true">↗</span>
+          </a>
+          <div class="social-links">
+            <a
+              href="https://github.com/BruceUGC"
+              rel="noreferrer"
+              target="_blank"
+            >
+              GitHub ↗
+            </a>
+            <a
+              href="https://www.linkedin.com/in/brucevdberg/"
+              rel="noreferrer"
+              target="_blank"
+            >
+              LinkedIn ↗
+            </a>
           </div>
-          <div class="project-body"><div class="project-title"><h3>Returnal & Returnal PC</h3></div>
-          <div class="skills"><h3>Platforms</h3><div class="skill-list"><span>PS5</span><span>PC</span></div>
-          <h4>Game overview</h4>
-          <p>Returnal is a third-person sci-fi action roguelike developed by Housemarque. Players take on the role of Selene, stranded on the mysterious alien planet of Atropos, where they must fight through hostile environments, adapt to ever-changing challenges, and uncover the secrets behind a mysterious time loop.</p>
-          <h4>My major contributions</h4>
-          <ul class="project-details">
-            <li>Supported AI team</li>
-            <li>Accessibility features</li>
-            <li>Game option settings implementations</li>
-          </ul>
-        </article>
-      </div>
-    </section>
-
-    <section class="section wrap" id="HobbyProjects">
-      <div class="section-heading"><div><p class="eyebrow">PERSONAL PROJECT(S)</p><h2>Self developement projects</h2></div></div>
-      <div class="project-grid">
-        <article class="project-card">
-          <div class="project-art">
-          <img class="project-screenshot-scale" src="./Images/PersonalDevelopment.png" alt="Icon of my personal development game engine I worked on">
-          <span class="art-caption">Unnamed Engine</span>
-          </div>
-          <div class="project-body"><div class="project-title"><h3>Unnamed Engine</h3></div><p>A personal development project Within I develop a game framework to learn and expand on my knowledge in general game development topics and my preferred fields</p>
-          <div class="skills"><div class="skill-list"><span>C++</span><span>OpenGL</span><span>Custom Framework</span></div>
-        </article>
-        <article class="project-card">
-          <div class="project-preview">
-          <!-- Static image -->
-          <img class="preview-static" src="./Images/NavGenPreview.png" alt="Screenshot of my game">
-          <!-- Animated video -->
-          <video class="preview-hover" muted loop playsinline preload="none"><source src="./assets/Videos/NavgenSpedup.mp4" type="video/mp4"></video>
-          </div>
-          <div class="project-body"><div class="project-title"><h3>Navmesh & Pathing</h3></div><p> A 3D navmesh generation and pathfinding implemented within my Unnamed Engine project. Sesearched and written by myself to learn the extensive possibilities with path generation.</p>
-          <div class="skills"><div class="skill-list"><span>C++</span><span>OpenGL</span><span>Unnamed Engine</span></div>
-        </article>
-         <article class="project-card">
-          <div class="project-preview">
-          <!-- Static image -->
-          <img class="preview-static" src="./Images/10milliondots.png" alt="Screenshot of my game">
-          <!-- Animated video -->
-          <video class="preview-hover" muted loop playsinline preload="none"><source src="./assets/Videos/10milliondots.mp4" type="video/mp4"></video>
-          </div>
-          <div class="project-body"><div class="project-title"><h3>Entity Component System</h3></div><p>Custom made Entity component system to create a high efficient processing system for a game engine. The core of of my Unnamed Engine project.</p>
-          <div class="skills"><div class="skill-list"><span>C++</span><span>OpenGL</span><span>Unnamed Engine</span></div>
-        </article>
-      </div>
-    </section>
-
-    <section class="section about-section" id="about"><div class="wrap about-layout">
-      <div><p class="eyebrow">SOME INFORMATION ABOUT ME</p><h2>Gamer by nature.<br><span class="muted">Programmer by practice.</span></h2></div>
-      <div class="about-copy"><p>I am a programmer who has a passion for making games. I care about understanding the systems I use and make the complex systems myself to make games feel more alive.
-          My passion for making games comes from my livelong history of enjoying playing games and interest in programming since I was young.</p>
-        <p>When I am not coding, I will be playing games and learn what makes each unique game fun to play to help inspire me with new ideas.</p>
-        <div class="skills"><h3>Tools I work with</h3><div class="skill-list"><span>Visual studio</span><span>UE5</span><span>Perforce/P4V</span><span>Github</span><span>UnrealGameSync</span></div>
-        <div class="skills"><h3>Technical specialisms</h3><div class="skill-list"><span>Entity Component System</span><span>Unreal Mass</span><span>Navmesh Generation</span><span>Pathfinding</span><span>AI systems</span></div></div>
-      </div>
-    </div></section>
-
-    <section class="section wrap" id="contact"><div class="contact-card"><p class="eyebrow">LIKE WHAT YOU SEE?</p><h2>Let me work with you,<br><span class="gradient-text">to make amazing games.</span></h2><p>Do you have an opportunity or any question? Feel free to reach out to me.</p><a class="button primary" href="mailto:bruceugc@gmail.com">Email me @ bruceugc@gmail.com <span aria-hidden="true">↗</span></a><div class="social-links"><a href="https://github.com/BruceUGC" target="_blank" rel="noreferrer">GitHub ↗</a><a href="https://www.linkedin.com/in/brucevdberg/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div></div></section>
-  </main>
-  <footer class="site-footer wrap"><a class="brand" href="#top"><span class="brand-mark">&lt;/&gt;</span>Bruce van den Berg — Games Programmer</a><a href="#top" class="back-top">Back to top ↑</a></footer>
-</body>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <a class="brand" href="#top">
+        <span class="brand-mark">&lt;/&gt;</span>
+        Bruce van den Berg — Games Programmer
+      </a>
+      <a class="back-top" href="#top">Back to top ↑</a>
+    </footer>
+  </body>
 </html>
